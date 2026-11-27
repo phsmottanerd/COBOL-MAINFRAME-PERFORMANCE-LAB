@@ -1,0 +1,7 @@
+MAINFRAME TRANSACTION PROCESSING REPORT
+------------------------------------------------------------------------------------------------------------------------
+
+TOTAL RECORDS: 00007
+VALID RECORDS: 00005
+INVALID RECORDS: 00002
+TOTAL VALID AMOUNT:         8,506.15

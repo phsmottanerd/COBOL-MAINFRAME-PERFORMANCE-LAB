@@ -1,0 +1,6 @@
+COBOL/TRANSACTION-PROCESSOR
+*.bak
+*.tmp
+*.log
+*.swp
+*~

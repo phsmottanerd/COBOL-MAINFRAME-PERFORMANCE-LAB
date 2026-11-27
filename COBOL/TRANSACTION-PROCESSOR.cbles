@@ -1,0 +1,3 @@
+           ELSE
+               ADD 1 TO WS-INVALID-COUNT
+           END-IF.
