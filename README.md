@@ -1,21 +1,23 @@
 
+ 
+ 
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
   <defs>
     <linearGradient id="bg" x2="1" y2="1">
-      <stop stop-color="#020806"/>
-      <stop offset="1" stop-color="#0b2916"/>
+      <stop stop-color="#020806"></stop>
+      <stop offset="1" stop-color="#0b2916"></stop>
     </linearGradient>
     <filter id="glow">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feGaussianBlur stdDeviation="3" result="b"></feGaussianBlur>
+      <feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge>
     </filter>
   </defs>
-  <rect width="1200" height="330" rx="12" fill="url(#bg)"/>
-  <rect x="2" y="2" width="1196" height="326" rx="11" fill="none" stroke="#00e676" stroke-width="2"/>
-  <rect x="2" y="2" width="1196" height="38" rx="10" fill="#10351f"/>
-  <circle cx="25" cy="21" r="6" fill="#00e676"/>
-  <circle cx="47" cy="21" r="6" fill="#70ef9b"/>
-  <circle cx="69" cy="21" r="6" fill="#b9ffcf"/>
+  <rect width="1200" height="330" rx="12" fill="url(#bg)"></rect>
+  <rect x="2" y="2" width="1196" height="326" rx="11" fill="none" stroke="#00e676" stroke-width="2"></rect>
+  <rect x="2" y="2" width="1196" height="38" rx="10" fill="#10351f"></rect>
+  <circle cx="25" cy="21" r="6" fill="#00e676"></circle>
+  <circle cx="47" cy="21" r="6" fill="#70ef9b"></circle>
+  <circle cx="69" cy="21" r="6" fill="#b9ffcf"></circle>
   <g font-family="monospace">
     <text x="95" y="27" fill="#b9ffcf" font-size="14">MAINFRAME TERMINAL // COBOL BATCH ENVIRONMENT</text>
     <text x="65" y="115" fill="#00ff77" font-size="17" filter="url(#glow)">SYSTEM STATUS: ONLINE</text>
@@ -27,13 +29,11 @@
     <text x="900" y="208" fill="#00e676" font-size="14">STATUS: COMPLETED</text>
     <text x="92" y="303" fill="#70ef9b" font-size="14">READY FOR EXECUTION_</text>
   </g>
-  <rect x="68" y="288" width="11" height="19" fill="#00e676"/>
+  <rect x="68" y="288" width="11" height="19" fill="#00e676"></rect>
 </svg>
 
- 
- 
- 
- 
+ <img width="1200" height="330" alt="download" src="https://github.com/user-attachments/assets/a97ce5a0-db44-46fc-a34f-6d1e096858f5" />
+
  
  <div align="center">
 
